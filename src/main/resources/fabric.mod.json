@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "katana",
+	"version": "${version}",
+	"name": "Katana",
+	"description": "Katana weapon with a custom swing animation.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.katana.KatanaMod"]
+	},
+	"mixins": [
+		"katana.mixins.json",
+		{
+			"config": "katana.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
